@@ -69,6 +69,16 @@ node scripts/build-client.mjs
 
 也可运行 `npm run build:client`。
 
+## AI 交流群与支持
+
+如果觉得这个插件好用，欢迎顺手点一下项目右上角免费的 **Star ⭐** 支持一下，非常感谢！
+
+想加入 **AI 交流群**、交流 DeepSeek Harness 玩法或反馈建议，可以扫描下方二维码添加博主微信（微信号：`awbz9324`）：
+
+<p align="left">
+  <img src="./docs/wechat-qr.jpg" alt="博主微信二维码（AI 交流群）" width="260" />
+</p>
+
 ## 灵感致谢与开源协议
 
 - 灵感源于 **Google AI Studio** 的冬季结冰输入框彩蛋，本项目为面向 DeepSeek Harness 的纯 Canvas 2D 原创重制与功能扩展。
