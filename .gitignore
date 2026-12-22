@@ -1,0 +1,9 @@
+# Dependencies & OS noise
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env*
+
+# Note: prebuilt client.js is intentionally tracked in this repository
+# so DeepSeek Harness users can install directly from GitHub with zero build steps.
