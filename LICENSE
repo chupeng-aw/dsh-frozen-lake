@@ -1,21 +1,41 @@
-MIT License
+dsh-frozen-lake Non-Commercial Open-Source License
+非商业开源使用许可协议
 
 Copyright (c) 2026 chupeng-aw
+Source / 官方仓库: https://github.com/chupeng-aw/dsh-frozen-lake
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Grant of Permission / 许可范围
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to use,
+   study, modify, and redistribute the Software strictly for PERSONAL,
+   NON-COMMERCIAL purposes, provided that the above copyright notice, this
+   license notice, and attribution to the original repository URL are retained
+   in all copies or substantial portions of the Software.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+   特此免费授予任何获得本软件及相关文档文件（下称“本软件”）副本的个人，仅限于【个人、
+   非商业用途】进行使用、学习、修改与免费分享转发，但须在所有副本或重要部分中完整保留上述
+   版权声明、本许可协议及原仓库地址。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Restrictions / 禁止事项（严禁倒卖与商用）
+   You may NOT, without prior explicit written permission from the copyright holder:
+   未经版权持有人事先书面许可，严禁任何个人、团队或机构进行以下行为：
+   - Sell, resell, rent, lease, sublicense, or redistribute the Software for any fee or profit.
+     以任何形式出售、倒卖、出租、转授权或收费搬运本软件；
+   - Use the Software, in whole or in part, for commercial purposes or revenue generation.
+     将本软件（全部或部分）用于任何商业用途或营利活动；
+   - Repackage or bundle the Software into paid products, paid courses, paid plugin packs,
+     VIP/paid community perks, or commercial services.
+     将本软件二次打包、整合或捆绑进付费产品、付费课程、付费插件合集、收费社群或商业服务中。
+
+3. Disclaimer of Warranty & Limitation of Liability / 免责声明
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+   本软件按“原样（AS IS）”免费提供，不附带任何明示或暗示的担保（包括但不限于适销性、特定
+   用途适用性及不侵权担保）。在任何情况下，作者或版权持有人均不对因使用本软件或与本软件
+   相关的任何索赔、直接或间接损害或其他责任承担责任。
