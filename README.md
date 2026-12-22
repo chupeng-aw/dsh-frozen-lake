@@ -4,6 +4,28 @@
 
 面向 DeepSeek Harness 的零侵入、零依赖输入框美化插件：当输入框为空且闲置几秒后，冰霜会从四边向中间有机蔓延，在输入框表面凝结出一层厚实通透的冬日冰湖，自动轮播四幕 50° 俯视水墨微缩剧场。
 
+## 效果预览
+
+**首次闲置 · 四边向内有机蔓延结冰**
+
+![蔓延结冰动画](./docs/previews/frost-creep.png)
+
+**冰钓（左右镜像全流程）**
+
+![冰钓场景](./docs/previews/fishing.png)
+
+**打雪仗 + 合作堆雪人（6 人各自为战）**
+
+![打雪仗与堆雪人场景](./docs/previews/snowball.png)
+
+**打冰球（2v2 · 三波次入场与守门员发球）**
+
+![打冰球场景](./docs/previews/hockey.png)
+
+**滑冰（5 人真蹬冰长滑与开火车离场）**
+
+![滑冰场景](./docs/previews/skating.png)
+
 ## 安装方式
 
 本仓库已直接内置预构建产物 `client.js`，**无需编译、无 `postinstall` 脚本**，安装即用。
@@ -58,6 +80,10 @@ dsh plugin add link:./dsh-frozen-lake
 | **幕间静谧留白时间** | `0.0s ~ 5.0s` |
 | **光标在空框内时也允许结冰** | 默认开启，适配 DSH 桌面端打开会话自动聚焦空输入框 |
 | **显示右上角 `×` 融化按钮** | 可显示或隐藏手动融化按钮，并支持「恢复默认」 |
+
+<p align="left">
+  <img src="./docs/previews/settings.png" alt="插件详情页实时设置面板" width="480" />
+</p>
 
 ## 开发与重新构建
 
