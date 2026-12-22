@@ -87,6 +87,8 @@ dsh plugin add link:./dsh-frozen-lake
 
 ## 开发与重新构建
 
+> 普通安装使用的用户**无需运行**此命令，仓库已内置打包好的 `client.js`，直接安装即可使用。
+
 如果修改了 `src/` 下的场景或渲染源码，请重新构建 `client.js` 并一并提交：
 
 ```bash
