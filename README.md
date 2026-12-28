@@ -2,7 +2,9 @@
 
 > An interactive winter frozen-lake Canvas 2D overlay plugin for idle **DeepSeek Harness** (`^0.3.0-rc.4`) composer boxes.
 
-面向 DeepSeek Harness 的零侵入、零依赖输入框美化插件：当输入框为空且闲置几秒后，冰霜会从四边向中间有机蔓延，在输入框表面凝结出一层厚实通透的冬日冰湖，自动轮播四幕 50° 俯视水墨微缩剧场。
+面向 DeepSeek Harness 的零侵入、零依赖输入框美化插件：当输入框为空且闲置几秒后，冰霜会从四边向中间有机蔓延，在输入框表面凝结出一层厚实通透的冬日冰湖，自动轮播四幕冬日微缩剧场。
+
+**v1.1.0 新特性**：全新内置 **「冬日少女团（8 人全员）」** Q 版定制逐帧动画角色包（公平轮换抽签机制、同屏绝不重复克隆），可在插件详情页一键在 **冬日少女团（8 人）** 与 **经典冬日小人** 之间实时切换，并自由调节人物尺寸！
 
 ## 效果预览
 
@@ -44,13 +46,6 @@
 dsh plugin add github:chupeng-aw/dsh-frozen-lake
 ```
 
-### 方式三：本地源码开发链接
-
-```bash
-git clone https://github.com/chupeng-aw/dsh-frozen-lake.git
-dsh plugin add link:./dsh-frozen-lake
-```
-
 ## 视觉与交互亮点
 
 - **有机蔓延结冰动画**：首次闲置结冰时，冰霜携带着冰晶白边从四角与四边不规则地向中央推进，冻住边缘立即起雾，中央保持清晰，冰面闭合后小人柔和入场。
@@ -73,6 +68,8 @@ dsh plugin add link:./dsh-frozen-lake
 
 | 设置项 | 说明 |
 | --- | --- |
+| **角色风格** | 一键切换「冬日少女团（8人全员）」或「经典冬日小人」 |
+| **人物大小** | 实时调节 Q 版少女团在冰面上的显示尺寸 |
 | **闲置结冰时间** | `1.0s ~ 30.0s` 滑块，附 `2s` / `3.5s` / `5s` / `10s` 快捷预设 |
 | **默认 / 当前场景** | 在冰钓、打雪仗、打冰球、滑冰四幕间切换 |
 | **自动轮播四幕** | 开启后依次循环四幕；关闭后单幕循环所选场景 |
@@ -84,18 +81,6 @@ dsh plugin add link:./dsh-frozen-lake
 <p align="left">
   <img src="./docs/previews/settings.png" alt="插件详情页实时设置面板" width="480" />
 </p>
-
-## 开发与重新构建
-
-> 普通安装使用的用户**无需运行**此命令，仓库已内置打包好的 `client.js`，直接安装即可使用。
-
-如果修改了 `src/` 下的场景或渲染源码，请重新构建 `client.js` 并一并提交：
-
-```bash
-node scripts/build-client.mjs
-```
-
-也可运行 `npm run build:client`。
 
 ## AI 交流群与支持
 
